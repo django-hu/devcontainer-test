@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/user/Github/devcontainer-test/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
